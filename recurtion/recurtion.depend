@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1771415363 source:d:\c\recurtion\main.c
+	<stdio.h>
+	<stdlib.h>
+

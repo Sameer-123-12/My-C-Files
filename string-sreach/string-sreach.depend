@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1771407562 source:d:\c\string-sreach\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

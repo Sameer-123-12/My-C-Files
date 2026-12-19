@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1771409685 source:d:\c\phone-sreach\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

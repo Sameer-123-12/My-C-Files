@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1771406928 source:d:\c\linearsreach\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
